@@ -1,0 +1,1 @@
+The Cogwheel is a crafting component and probably the first thing you'll make. It is three iron ingots in a row with two nuggets on top at either side to get three. It is used to make the Hornbox.
